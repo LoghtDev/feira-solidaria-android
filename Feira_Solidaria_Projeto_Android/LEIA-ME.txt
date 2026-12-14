@@ -1,0 +1,31 @@
+FEIRA SOLIDÁRIA — PDV ANDROID
+
+Projeto Android nativo (WebView offline) com o HTML Fundo_400 incorporado.
+Abertura: R$ 1.151,15 em dinheiro e R$ 361,49 em Pix provisório.
+Fundo inicial: R$ 240 em dinheiro e R$ 160 em Pix.
+Arrecadação inicial estimada: R$ 1.112,64.
+
+GERAR O APK NO ANDROID STUDIO
+1. Extraia o ZIP. Abra a pasta que contém settings.gradle em Android Studio.
+2. Use JDK 17, Android SDK Platform 35 e Gradle 8.9. Se solicitado,
+   instale o SDK e selecione Gradle 8.9 localmente ou deixe a IDE configurar.
+3. Aguarde a sincronização. Menu Build > Build Bundle(s) / APK(s) > Build APK(s)
+   (o nome do menu pode variar conforme a versão).
+4. APK esperado: app/build/outputs/apk/debug/app-debug.apk.
+   A compilação debug é assinada automaticamente com a chave debug.
+
+ALTERNATIVA GITHUB ACTIONS
+Suba o conteúdo desta pasta para um repositório seu (preferencialmente privado),
+incluindo .github/workflows/apk.yml. Na aba Actions, selecione Compilar APK Android,
+Run workflow. Após sucesso, baixe o artefato Feira-Solidaria-APK e extraia o APK.
+Não coloque backups reais de vendas ou chaves de assinatura no repositório.
+
+MIGRAÇÃO E BACKUPS
+O aplicativo tem armazenamento separado do navegador. Antes de migrar, exporte
+um backup JSON da versão Fundo_400 no computador e importe na aba Dados do app.
+Não use os dois caixas simultaneamente sem controle separado: não há sincronização.
+Não desinstale ou limpe dados do app sem exportar backup.
+
+O projeto não foi compilado ou testado num Android real neste ambiente: faltam
+SDK e acesso aos servidores de dependências. Valide a instalação, uma venda de teste,
+backup, restauração e correção Pix antes de usar no caixa real.
